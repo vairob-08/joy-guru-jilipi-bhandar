@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://souvi.github.io/joy-guru-jilipi-bhandar/sitemap.xml
